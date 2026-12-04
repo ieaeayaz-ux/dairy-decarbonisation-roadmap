@@ -1,0 +1,9 @@
+item,value,unit
+Useful heat,21.0,GWh
+  of which below 100 °C,17.85,GWh
+  of which steam,3.15,GWh
+Gas input,23.33,GWh
+Electricity,9.0,GWh
+Scope 1 (gas),4736.67,t CO2
+"Scope 2 (location-based, hourly 2023 factors)",3358.87,t CO2
+Total,8095.54,t CO2
