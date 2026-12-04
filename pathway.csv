@@ -1,0 +1,9 @@
+year,step,added_to,avoided_t,extra_cost_eur,abatement_eur_t,total_t_after
+2030,PV,Baseline,155.6,-162950,-1047.0,5493.9
+2030,PV + heat pump,PV,1690.7,21510,12.7,3803.1
+2030,PV + HP + air HP,PV + heat pump,266.9,39170,146.7,3536.2
+2030,Full electrification,PV + HP + air HP,0.0,0,,3536.2
+2045,PV,Baseline,37.3,-162950,-4366.3,4918.2
+2045,PV + heat pump,PV,1905.7,30660,16.1,3012.6
+2045,PV + HP + air HP,PV + heat pump,1813.2,314760,173.6,1199.4
+2045,Full electrification,PV + HP + air HP,153.9,33480,217.5,1045.4
